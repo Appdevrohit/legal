@@ -1,16 +1,12 @@
-# Unit Pocket — Legal Pages
+# Moved
 
-Privacy policy and terms of use for **Unit Pocket** by **Roviora Lab**, hosted via [GitHub Pages](https://appdevrohit.github.io/legal/).
+The Unit Pocket privacy policy and terms now live with the pages of every other Roviora Labs app:
+**https://appdevrohit.github.io/Snapora_legal/**
 
-## Pages
+| Old page | New page |
+| --- | --- |
+| privacy-policy.html | [unit-pocket-privacy.html](https://appdevrohit.github.io/Snapora_legal/unit-pocket-privacy.html) |
+| terms-and-conditions.html | [unit-pocket-terms.html](https://appdevrohit.github.io/Snapora_legal/unit-pocket-terms.html) |
 
-| Document | Link |
-|----------|------|
-| Privacy Policy | [privacy-policy.html](https://appdevrohit.github.io/legal/privacy-policy.html) |
-| Terms & Conditions | [terms-and-conditions.html](https://appdevrohit.github.io/legal/terms-and-conditions.html) |
-
-## Publisher
-
-**Roviora Lab**\
-Developer: Rohit Kevat\
-Contact: [rovioralabs.carrd.co](https://rovioralabs.carrd.co/)
+Keep this repository and its two pages. They send visitors to the new address, and the App Store and installed versions of
+Unit Pocket still link here.
